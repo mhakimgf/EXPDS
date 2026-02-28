@@ -72,9 +72,7 @@ Ikuti instruksi di browser untuk menyelesaikan autentikasi.
 
 ### 6. Jalankan Notebook
 
-```bash
-jupyter notebook
-```
+Kalo bisa ubah dulu interpreternya jadi venv yang baru dia buat diatas, Kalo gabisa coba pip install di main interpreternya 
 
 Buka file `main_antigravity.ipynb` untuk menjalankan pipeline utama.
 
